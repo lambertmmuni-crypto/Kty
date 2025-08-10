@@ -1,0 +1,130 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* ELOHIM HUB - Spiritual Design System */
+    --background: 245 50% 98%;
+    --foreground: 224 71% 20%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 224 71% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 224 71% 20%;
+
+    /* Spiritual Blue Primary */
+    --primary: 224 71% 20%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 224 100% 45%;
+
+    /* Pure Secondary */
+    --secondary: 220 14% 96%;
+    --secondary-foreground: 224 71% 20%;
+
+    /* Golden Accent */
+    --accent: 43 96% 56%;
+    --accent-foreground: 224 71% 20%;
+    --accent-soft: 43 96% 96%;
+
+    /* Gentle Muted */
+    --muted: 220 14% 96%;
+    --muted-foreground: 215 16% 47%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 224 71% 20%;
+
+    /* Sacred Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(224 71% 20%), hsl(224 100% 45%));
+    --gradient-divine: linear-gradient(135deg, hsl(43 96% 56%), hsl(45 93% 47%));
+    --gradient-peaceful: linear-gradient(180deg, hsl(220 14% 98%), hsl(220 14% 96%));
+    --gradient-hero: linear-gradient(135deg, hsl(224 71% 20%) 0%, hsl(224 100% 45%) 50%, hsl(43 96% 56%) 100%);
+
+    /* Sacred Shadows */
+    --shadow-divine: 0 10px 40px -15px hsl(224 71% 20% / 0.3);
+    --shadow-peaceful: 0 4px 20px -8px hsl(224 71% 20% / 0.1);
+    --shadow-golden: 0 8px 30px -10px hsl(43 96% 56% / 0.3);
+
+    /* Holy Animations */
+    --transition-divine: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-peaceful: all 0.3s ease-in-out;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* ELOHIM HUB - Dark Sacred Theme */
+    --background: 224 71% 4%;
+    --foreground: 220 14% 96%;
+
+    --card: 224 71% 6%;
+    --card-foreground: 220 14% 96%;
+
+    --popover: 224 71% 6%;
+    --popover-foreground: 220 14% 96%;
+
+    --primary: 43 96% 56%;
+    --primary-foreground: 224 71% 4%;
+    --primary-glow: 43 96% 70%;
+
+    --secondary: 224 71% 10%;
+    --secondary-foreground: 220 14% 96%;
+
+    --accent: 43 96% 56%;
+    --accent-foreground: 224 71% 4%;
+    --accent-soft: 43 96% 10%;
+
+    --muted: 224 71% 10%;
+    --muted-foreground: 215 16% 65%;
+
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 220 14% 96%;
+
+    --border: 224 71% 12%;
+    --input: 224 71% 12%;
+    --ring: 43 96% 56%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
